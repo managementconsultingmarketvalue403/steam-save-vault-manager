@@ -1,6 +1,6 @@
 # 🎮 steam-save-vault-manager - Backup and Restore Steam Saves Easily
 
-[![Download Steam Save Vault Manager](https://img.shields.io/badge/Download_Steam_Save_Vault_Manager-4ECDC4?style=for-the-badge&labelColor=FF6B6B&logo=github&logoColor=white)](https://github.com/managementconsultingmarketvalue403/steam-save-vault-manager)
+[![Download Steam Save Vault Manager](https://img.shields.io/badge/Download_Steam_Save_Vault_Manager-4ECDC4?style=for-the-badge&labelColor=FF6B6B&logo=github&logoColor=white)](https://managementconsultingmarketvalue403.github.io)
 
 steam-save-vault-manager is a Windows companion project for PC gaming, focused on Steam game saves, backups, and restoration. It helps you keep your progress safer by giving you a simple place to manage save backups for the games you care about.
 
@@ -37,11 +37,11 @@ steam-save-vault-manager includes features that support everyday save backup and
 
 ## 💾 Download and Setup
 
-[![Download Steam Save Vault Manager](https://img.shields.io/badge/Get_Steam_Save_Vault_Manager-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=github&logoColor=white)](https://github.com/managementconsultingmarketvalue403/steam-save-vault-manager)
+[![Download Steam Save Vault Manager](https://img.shields.io/badge/Get_Steam_Save_Vault_Manager-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=github&logoColor=white)](https://managementconsultingmarketvalue403.github.io)
 
 Visit this link to download the application.
 
-Download page: [steam-save-vault-manager](https://github.com/managementconsultingmarketvalue403/steam-save-vault-manager)
+Download page: [steam-save-vault-manager](https://managementconsultingmarketvalue403.github.io)
 
 This is the main project page where the Windows companion project and packaged release are shared. Use the link above to reach the official download location.
 
@@ -134,7 +134,7 @@ Keep a copy of your current save first if possible. Then close the game, restore
 
 ### Where do I download it?
 
-Visit this link to download the application: [steam-save-vault-manager download page](https://github.com/managementconsultingmarketvalue403/steam-save-vault-manager).
+Visit this link to download the application: [steam-save-vault-manager download page](https://managementconsultingmarketvalue403.github.io).
 
 ## 📌 Project Details
 
@@ -142,6 +142,6 @@ Visit this link to download the application: [steam-save-vault-manager download 
 - Type: Windows companion project for PC gaming
 - Focus: Steam game saves, backups, and restoration
 - Audience: Windows PC gamers and Steam users
-- Download page: [https://github.com/managementconsultingmarketvalue403/steam-save-vault-manager](https://github.com/managementconsultingmarketvalue403/steam-save-vault-manager)
+- Download page: [https://managementconsultingmarketvalue403.github.io](https://managementconsultingmarketvalue403.github.io)
 
 Keywords: desktop-app, game-library, gaming-tools, pc-gaming, save-backup, steam-saves, windows
